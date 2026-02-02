@@ -1,0 +1,12 @@
+<resources>
+    <string-array name="incident_categories">
+        <item>Select Incident Type</item>
+        <item>Robbery</item>
+        <item>Assault</item>
+        <item>Domestic Violence</item>
+        <item>Fire</item>
+        <item>Accident</item>
+        <item>Suspicious Activity</item>
+        <item>Other</item>
+    </string-array>
+</resources>
